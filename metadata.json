@@ -1,0 +1,6 @@
+{
+  "name": "Sofia AI",
+  "description": "JARVIS-inspired personal Android AI assistant and Life OS with multi-voice Gemini Live synthesis, multimodal vision lens, Life Note Vault, and device automation.",
+  "requestFramePermissions": ["microphone", "camera"],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
